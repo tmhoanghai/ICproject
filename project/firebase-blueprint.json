@@ -1,0 +1,25 @@
+{
+  "collections": [
+    {
+      "collectionId": "players",
+      "description": "Players highlighted or manually tracked by admins.",
+      "fields": [
+        {
+          "dataType": "string",
+          "description": "Username of the player",
+          "fieldName": "username"
+        },
+        {
+          "dataType": "timestamp",
+          "description": "When the player was added",
+          "fieldName": "addedAt"
+        },
+        {
+          "dataType": "string",
+          "description": "The admin who added this player",
+          "fieldName": "addedBy"
+        }
+      ]
+    }
+  ]
+}

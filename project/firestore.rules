@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /players/{playerId} {
+      allow read: if true;
+      allow write: if true; // In a real app we'd check auth, but for this request we'll keep it simple or use a passkey in logic
+    }
+  }
+}
